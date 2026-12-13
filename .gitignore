@@ -1,7 +1,9 @@
 zen-themes.css
 customChrome.css
+customContent.css
 
 theme/icons/src/
+misc/
 
 .DS_Store
 Thumbs.db
