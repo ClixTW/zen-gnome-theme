@@ -7,6 +7,7 @@
     "audio-speakers-symbolic",
     "audio-volume-muted-symbolic",
     "bell-outline-symbolic",
+    "blocks-symbolic",
     "brush-symbolic",
     "build-configure-symbolic",
     "bullet-symbolic",
@@ -58,6 +59,7 @@
     "mic-1-symbolic",
     "mic-none-symbolic",
     "minus-symbolic",
+    "mixer-sliders-symbolic",
     "move-tool-symbolic",
     "newspaper-symbolic",
     "non-starred-symbolic",
@@ -119,6 +121,7 @@
     "window-minimize-symbolic",
     "window-new-symbolic",
     "window-restore-symbolic",
+    "x-symbolic",
     "zoom-in-symbolic",
     "zoom-out-symbolic"
   ]
