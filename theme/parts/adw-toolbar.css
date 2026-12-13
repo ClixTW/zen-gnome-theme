@@ -20,6 +20,21 @@
   --zen-toolbar-height: 40px !important;
 }
 
+/* Split View */
+.zen-browser-toolbar[split] {
+  .zen-browser-toolbar-unsplit {
+    padding: 4px !important;
+    background-color: var(--gnome-button-background) !important;
+    border-radius: 99px !important;
+    &:hover {
+      background-color: var(--gnome-button-hover-background) !important;
+    }
+    &:active {
+      background-color: var(--gnome-button-active-background) !important;
+    }
+  }
+}
+
 /* Little zen */
 #main-window[zen-little-window="true"] {
   #zen-little-window-open-in-space {
