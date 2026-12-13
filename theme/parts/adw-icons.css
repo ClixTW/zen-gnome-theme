@@ -81,13 +81,15 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 /*   list-style-image: url("account-private.svg", unset) !important; */
 }
 #back-button,
-#zen-little-window-back {
+.zen-browser-toolbar-back {
   list-style-image: var(--gnome-icon-go-previous-symbolic) !important;
 }
-#forward-button {
+#forward-button,
+.zen-browser-toolbar-forward {
   list-style-image: var(--gnome-icon-go-next-symbolic) !important;
 }
-#reload-button {
+#reload-button,
+.zen-browser-toolbar-reload {
   list-style-image: var(--gnome-icon-view-refresh-symbolic) !important;
 }
 #stop-button {
@@ -722,7 +724,8 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
   list-style-image: var(--gnome-icon-view-more-horizontal-symbolic) !important;
 }
 #zen-copy-url-button image,
-.sr-url-icon {
+.sr-url-icon,
+.zen-browser-toolbar-copy-domain {
   list-style-image: var(--gnome-icon-chain-link-loose-symbolic) !important;
 }
 #zen-boost-case[case-mode="capitalize"] {
@@ -896,6 +899,12 @@ toolbarbutton[data-l10n-id="library-footer-close-button"] image {
 .zen-settings-category[data-action="open-privacy-settings"] img {
   content: var(--gnome-icon-privacy-symbolic) !important;
 }
+.zen-settings-category[data-action="open-passwords-settings"] img {
+  content: var(--gnome-icon-key-symbolic) !important;
+}
+.zen-settings-category[data-action="open-permissions-settings"] img {
+  content: var(--gnome-icon-mixer-sliders-symbolic) !important;
+}
 .zen-settings-category[data-action="open-accessibility-settings"] img {
   content: var(--gnome-icon-preferences-desktop-accessibility-symbolic) !important;
 }
@@ -910,4 +919,14 @@ toolbarbutton[data-l10n-id="library-footer-close-button"] image {
 }
 .zen-settings-category[data-action="open-about"] img {
   content: var(--gnome-icon-info-outline-symbolic) !important;
+}
+/*  */
+.zen-browser-toolbar-site-info {
+  list-style-image: var(--gnome-icon-view-more-symbolic) !important;
+}
+.zen-browser-toolbar-layout {
+  list-style-image: var(--gnome-icon-blocks-symbolic) !important;
+}
+.zen-browser-toolbar-unsplit {
+  list-style-image: var(--gnome-icon-x-symbolic) !important;
 }
