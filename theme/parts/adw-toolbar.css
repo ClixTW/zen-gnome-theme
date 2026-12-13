@@ -22,12 +22,6 @@
 
 /* Little zen */
 #main-window[zen-little-window="true"] {
-  #nav-bar {
-    padding-inline: 0 !important;
-  }
-  #back-button {
-    margin-inline: var(--gnome-menu-padding) -8px !important;
-  }
   #zen-little-window-open-in-space {
     height: var(--urlbar-height) !important;
     border: none !important;
