@@ -44,21 +44,18 @@
   #zen-copy-url-button {
     order: -1 !important;
   }
-  #urlbar-input {
-    padding-inline: var(--gnome-menu-item-padding) !important;
-    color: var(--gnome-menu-color) !important;
+  .urlbar-input-box {
+    margin-inline: 0 !important;
     &:hover {
       background-color: var(--gnome-hover-color) !important;
     }
     &:active {
       background-color: var(--gnome-active-color) !important;
     }
-    :root[zen-has-empty-tab="true"] #urlbar & {
-      background-color: transparent !important;
+    .textbox-input {
+      padding-inline: var(--gnome-menu-item-padding) !important;
+      color: var(--gnome-menu-color) !important;
     }
-  }
-  .urlbar-input-box {
-    margin-inline: 0 !important;
   }
   .unified-extensions-item,
   .identity-box-button,
