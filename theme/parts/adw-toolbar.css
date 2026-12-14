@@ -23,6 +23,7 @@
 /* Split View */
 .zen-browser-toolbar[split] {
   .zen-browser-toolbar-unsplit {
+    margin-right: 4px !important;
     padding: 4px !important;
     background-color: var(--gnome-button-background) !important;
     border-radius: 99px !important;
