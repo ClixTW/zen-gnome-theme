@@ -74,7 +74,7 @@ tooltip {
 
 /* Split View */
 .zen-split-view-actions {
-  margin-top: 4px !important;
+  margin-top: 8px !important;
   background: var(--gnome-menu-background) !important;
   color: var(--gnome-menu-color) !important;
   box-shadow: var(--gnome-menu-shadow) !important;
