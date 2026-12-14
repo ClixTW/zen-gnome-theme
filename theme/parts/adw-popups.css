@@ -223,6 +223,12 @@ popupnotification {
 /* Download panel */
 #downloadsListBox richlistitem {
   border-radius: var(--gnome-card-radius) !important;
+  &:hover {
+    background: var(--gnome-hover-color) !important;
+  }
+  &:active {
+    background: var(--gnome-active-color) !important;
+  }
 }
 
 /* Autocomplete suggestions */
