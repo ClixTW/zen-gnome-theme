@@ -118,15 +118,15 @@ zen-library {
 /* Button */
 .zen-library-download-badge {
   &[downloading]::after {
-    fill: var(--gnome-palette-dark-4) !important;
+    fill: var(--gnome-menu-color) !important;
   }
   .zen-library-download-progress {
     --thickness: 6px !important;
     .zen-library-download-progress-track {
-      stroke: light-dark(var(--gnome-trough-background), var(--gnome-accent)) !important;
+      stroke: light-dark(var(--gnome-trough-background), var(--gnome-accent-bg)) !important;
     }
     .zen-library-download-progress-arc {
-      stroke: var(--gnome-accent-bg) !important;
+      stroke: var(--gnome-accent) !important;
     }
   }
 }
