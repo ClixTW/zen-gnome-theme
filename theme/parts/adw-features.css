@@ -116,6 +116,10 @@ zen-library {
   color: var(--gnome-menu-color) !important;
 }
 /* Button */
+#library-button-badge:not([downloading]) {
+  opacity: 0 !important;
+  transition: opacity var(--gnome-animation-time) 2s !important;
+}
 .zen-library-download-badge {
   &[downloading]::after {
     fill: var(--gnome-menu-color) !important;
@@ -129,9 +133,6 @@ zen-library {
       stroke: var(--gnome-accent) !important;
     }
   }
-}
-#library-button-badge:not([downloading]) {
-  display: none !important;
 }
 .zen-library-download-list-download {
   border-radius: var(--gnome-card-radius) !important;
