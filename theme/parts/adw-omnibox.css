@@ -131,9 +131,6 @@
     }
   }
 }
-#urlbar[breakout-extend] #urlbar-zoom-button {
-  display: none !important;
-}
 
 /* Center text */
 .urlbar-input,

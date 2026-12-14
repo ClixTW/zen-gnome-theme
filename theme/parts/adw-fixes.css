@@ -48,23 +48,11 @@ moz-promo {
   }
 }
 
-/* Site Data popup */
-/* Fix bottom padding for the clear site data footer */
-#identity-popup-clear-sitedata-footer {
-  padding-bottom: var(--gnome-menu-padding) !important;
-}
-
 /* Folder tabs popup */
 /* Add missing item background padding */
 #zen-folder-tabs-popup .folders-tabs-list-item-content {
   padding-block: 4px !important;
   margin-block: 0 !important;
-}
-
-/* Notification popup */
-/* Remove excessive left margin from the site list section */
-popupnotification .webext-perm-domains-list {
-  margin-left: 0 !important;
 }
 
 /* Panel */
