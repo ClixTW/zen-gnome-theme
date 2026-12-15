@@ -1,6 +1,8 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Global CSS variables */
+/* ==========================================================================
+   Global CSS variables
+   ========================================================================== */
 :host(:is(.anonymous-content-host, notification-message)),
 :root {
   --zen-border-radius: 9px !important;
@@ -35,7 +37,9 @@
   --input-background-color: var(--gnome-card-shade-color) !important;
 }
 
-/* Override window and sidebar background colors */
+/* ==========================================================================
+   Override window and sidebar background colors
+   ========================================================================== */
 @media not (-moz-pref("zen.gnome.theme.color-override.disabled")) {
   browser {
     background-color: var(--gnome-window-background) !important;

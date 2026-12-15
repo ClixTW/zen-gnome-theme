@@ -1,16 +1,22 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Scrollbar */
+/* ==========================================================================
+   Scrollbar
+   ========================================================================== */
 :root {
   scrollbar-color: var(--gnome-trough-background) var(--gnome-hover-color) !important;
 }
 
-/* Splitter */
+/* ==========================================================================
+   Splitter
+   ========================================================================== */
 #zen-sidebar-splitter {
   background-color: transparent !important;
 }
 
-/* Input box */
+/* ==========================================================================
+   Input box
+   ========================================================================== */
 input:where([type="email"],
 [type="tel"],
 [type="text"],
@@ -31,7 +37,9 @@ input::-moz-search-clear-button:hover {
   opacity: 1 !important;
 }
 
-/* Find bar */
+/* ==========================================================================
+   Find bar
+   ========================================================================== */
 findbar {
   --findbar-container-height: var(--gnome-entry-height) !important;
   align-items: center;
@@ -53,7 +61,9 @@ findbar {
   }
 }
 
-/* Status panel */
+/* ==========================================================================
+   Status panel
+   ========================================================================== */
 #statuspanel {
   padding: var(--gnome-toolbar-padding) !important;
 }
@@ -66,13 +76,17 @@ findbar {
   color: var(--gnome-menu-color) !important;
 }
 
-/* Tooltips */
+/* ==========================================================================
+   Tooltips
+   ========================================================================== */
 tooltip {
   border-radius: var(--gnome-button-radius) !important;
   border: 0.5px solid var(--gnome-border-color) !important;
 }
 
-/* Split View */
+/* ==========================================================================
+   Split View
+   ========================================================================== */
 .zen-split-view-actions {
   margin-top: 8px !important;
   background: var(--gnome-menu-background) !important;
@@ -88,14 +102,18 @@ tooltip {
   }
 }
 
-/* Custom toolbar interface */
+/* ==========================================================================
+   Custom toolbar interface
+   ========================================================================== */
 #customization-panelWrapper .panel-arrowcontent {
   --panel-border-radius: var(--gnome-popover-radius) !important;
   --panel-background-color: var(--gnome-card-background) !important;
   padding: var(--gnome-menu-padding) !important;
 }
 
-/* Fullscreen and pointerlock warning */
+/* ==========================================================================
+   Fullscreen and pointerlock warning
+   ========================================================================== */
 .pointerlockfswarning {
   background-color: rgba(0, 0, 0, 0.7) !important;
   box-shadow: var(--gnome-menu-shadow) !important;
@@ -122,7 +140,9 @@ tooltip {
   display: none !important;
 }
 
-/* Picture-in-Picture */
+/* ==========================================================================
+   Picture-in-Picture
+   ========================================================================== */
 #controls {
   .control-button {
     border-radius: 99px !important;
@@ -157,8 +177,9 @@ body:not(:fullscreen) #controls:hover .control-item:not(:hover),
   opacity: 1 !important;
 }
 
-/* Menu checkbox/radio */
-/* From firefox-gnome-theme */
+/* ==========================================================================
+   Menu checkbox/radio - From firefox-gnome-theme
+   ========================================================================== */
 menuitem[type="checkbox"],
 menuitem[type="radio"] {
   &::before {
@@ -186,7 +207,9 @@ menuitem[type="radio"] {
     content: var(--gnome-icon-bullet-symbolic) !important;
   }
 }
-/* Checkbox */
+/* --------------------------------------------------------------------------
+   Checkbox
+   -------------------------------------------------------------------------- */
 input[type="checkbox"],
 checkbox:not(.treenode-checkbox) > .checkbox-check {
   appearance: none !important;
@@ -216,7 +239,9 @@ checkbox:not(.treenode-checkbox) > .checkbox-check[checked] {
   fill: white !important;
   -moz-context-properties: fill;
 }
-/* Radio */
+/* --------------------------------------------------------------------------
+   Radio
+   -------------------------------------------------------------------------- */
 input[type="radio"],
 radio > .radio-check {
   appearance: none !important;
@@ -256,7 +281,9 @@ radio > .radio-check[selected] {
 .radio-label {
   margin-inline-start: 3px !important;
 }
-/* Switchers */
+/* --------------------------------------------------------------------------
+   Switchers
+   -------------------------------------------------------------------------- */
 .toggle-button {
   --toggle-height: 26px !important;
   --toggle-width: 48px !important;

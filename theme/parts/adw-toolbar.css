@@ -1,13 +1,17 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --zen-toolbar-element-bg: var(--gnome-selected-color) !important;
   --zen-toolbar-element-bg-hover: var(--gnome-selected-hover-color) !important;
   --toolbar-background-color: var(--gnome-toolbar-background) !important;
 }
 
-/* Main menu and overflow buttons */
+/* ==========================================================================
+   Main menu and overflow buttons
+   ========================================================================== */
 #PanelUI-button {
   order: 1 !important;
 }
@@ -15,12 +19,16 @@
   order: -1 !important;
 }
 
-/* Toolbar */
+/* ==========================================================================
+   Toolbar
+   ========================================================================== */
 #zen-appcontent-navbar-wrapper {
   --zen-toolbar-height: 40px !important;
 }
 
-/* Split View */
+/* ==========================================================================
+   Split View
+   ========================================================================== */
 .zen-browser-toolbar[split] {
   .zen-browser-toolbar-unsplit {
     margin-right: 4px !important;
@@ -36,7 +44,9 @@
   }
 }
 
-/* Little zen */
+/* ==========================================================================
+   Little zen
+   ========================================================================== */
 #main-window[zen-little-window="true"] {
   #zen-little-window-open-in-space {
     height: var(--urlbar-height) !important;

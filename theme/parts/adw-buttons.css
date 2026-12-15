@@ -1,6 +1,8 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --toolbarbutton-border-radius: var(--gnome-button-radius) !important;
   --toolbarbutton-background-color-hover: var(--gnome-hover-color) !important;
@@ -21,7 +23,9 @@
   --in-content-primary-button-text-color: var(--gnome-menu-color) !important;
 }
 
-/* Buttons */
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
 toolbarbutton {
   --toolbarbutton-border-radius: var(--gnome-button-radius) !important;
   &:active, &:active:hover {
@@ -68,7 +72,9 @@ button {
   --toolbarbutton-padding-inner: 8px !important;
 }
 
-/* Fix button glitches */
+/* ==========================================================================
+   Fix button glitches
+   ========================================================================== */
 #identity-icon-box {
   background-color: transparent !important;
 }
@@ -117,8 +123,9 @@ button {
   }
 }
 
-/* Combined buttons */
-/* Adapted from firefox-gnome-theme */
+/* ==========================================================================
+   Combined buttons - Adapted from firefox-gnome-theme
+   ========================================================================== */
 #appMenu-popup .toolbaritem-combined-buttons toolbarbutton,
 #context-navigation menuitem {
   background-color: var(--gnome-button-background) !important;

@@ -1,11 +1,15 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --zen-dialog-background: var(--gnome-menu-background) !important;
 }
 
-/* Dialogs */
+/* ==========================================================================
+   Dialogs
+   ========================================================================== */
 window {
   width: initial !important;
 }
@@ -13,7 +17,9 @@ dialog {
   padding: var(--gnome-dialog-padding) !important;
 }
 
-/* Dialog boxes */
+/* ==========================================================================
+   Dialog boxes
+   ========================================================================== */
 .dialogBox {
   border-radius: var(--gnome-dialog-radius) !important;
   border: none !important;
@@ -25,7 +31,9 @@ dialog {
   }
 }
 
-/* Content */
+/* ==========================================================================
+   Content
+   ========================================================================== */
 dialog {
   #titleContainer {
     justify-content: center !important;
@@ -52,7 +60,9 @@ dialog {
   }
 }
 
-/* Buttons */
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
 .dialog-button-box {
   gap: 12px !important;
   button {
@@ -92,12 +102,16 @@ dialog {
   }
 }
 
-/* Browser dialogs */
+/* ==========================================================================
+   Browser dialogs
+   ========================================================================== */
 #dialogGrid {
   padding-bottom: 8px !important;
 }
 
-/* Edit bookmark */
+/* ==========================================================================
+   Edit bookmark
+   ========================================================================== */
 #editBMPanel_locationField {
   width: 100% !important;
 }
@@ -119,7 +133,9 @@ dialog {
   box-shadow: none !important;
 }
 
-/* Clear browsing data and cookies */
+/* ==========================================================================
+   Clear browsing data and cookies
+   ========================================================================== */
 #SanitizeDialog {
   #titleText {
     padding-block: 12px !important;
@@ -131,7 +147,9 @@ dialog {
   }
 }
 
-/* Clear all data for this website */
+/* ==========================================================================
+   Clear all data for this website
+   ========================================================================== */
 #clearDataForSiteDialogWindow {
   p, li {
     text-align: center !important;
@@ -144,7 +162,9 @@ dialog {
   }
 }
 
-/* Space routing settings */
+/* ==========================================================================
+   Space routing settings
+   ========================================================================== */
 #zenSpaceRoutingDialog {
   #sr-content {
     padding: var(--gnome-dialog-padding) 0 !important;
@@ -154,7 +174,9 @@ dialog {
   }
 }
 
-/* Share link */
+/* ==========================================================================
+   Share link
+   ========================================================================== */
 #zenShareConfirmDialog h2 {
   display: flex !important;
   justify-content: center !important;

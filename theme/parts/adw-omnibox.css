@@ -1,13 +1,17 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --urlbar-box-background-color: var(--gnome-selected-color) !important;
   --urlbar-box-background-color-hover: var(--gnome-selected-hover-color) !important;
   --urlbar-box-background-color-active: var(--gnome-selected-active-color) !important;
 }
 
-/* URL bar and toolbars */
+/* ==========================================================================
+   URL bar and toolbars
+   ========================================================================== */
 .urlbar {
   --urlbarview-separator-color: var(--gnome-menu-separator-color) !important;
 }
@@ -35,7 +39,9 @@
   animation: none !important;
 }
 
-/* URL bar buttons */
+/* ==========================================================================
+   URL bar buttons
+   ========================================================================== */
 :root:not([zen-has-empty-tab="true"]) #urlbar:not([breakout-extend]) .urlbar-input-container {
   --urlbar-icon-border-radius: 0 !important;
   align-items: stretch !important;
@@ -129,7 +135,9 @@
   }
 }
 
-/* Center text */
+/* ==========================================================================
+   Center text
+   ========================================================================== */
 .urlbar-input,
 .urlbar-input[aria-expanded="false"] {
   text-align: center !important;
@@ -138,7 +146,9 @@
   text-align: match-parent !important;
 }
 
-/* URL bar results */
+/* ==========================================================================
+   URL bar results
+   ========================================================================== */
 .urlbarView-results {
   max-height: 248px !important;
 }
@@ -180,7 +190,9 @@
   }
 }
 
-/* Action badges */
+/* ==========================================================================
+   Action badges
+   ========================================================================== */
 #urlbar-search-mode-indicator {
   padding-inline: var(--gnome-menu-item-padding) !important;
   color: var(--gnome-menu-color) !important;

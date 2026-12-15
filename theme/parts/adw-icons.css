@@ -1,12 +1,16 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --toolbarbutton-icon-fill: var(--gnome-toolbar-icon-fill) !important;
   --toolbarbutton-icon-fill-attention: var(--gnome-accent) !important;
 }
 
-/* Icon colors */
+/* ==========================================================================
+   Icon colors
+   ========================================================================== */
 toolbarbutton:not(#zen-media-controls-toolbar toolbarbutton) {
   --toolbarbutton-icon-fill: var(--gnome-toolbar-icon-fill) !important;
 }
@@ -14,7 +18,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
   opacity: 0.5 !important;
 }
 
-/* Fix icon colors */
+/* ==========================================================================
+   Fix icon colors
+   ========================================================================== */
 .unified-extensions-item,
 .identity-box-button,
 .urlbar-page-action {
@@ -45,7 +51,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
   color: var(--gnome-toolbar-icon-fill) !important;
 }
 
-/* Adjust icon size */
+/* ==========================================================================
+   Adjust icon size
+   ========================================================================== */
 #restore-button,
 #fullscreen-button,
 .zen-glance-sidebar-open,
@@ -56,8 +64,12 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
   }
 }
 
-/* Replace icons */
-/* Context menu */
+/* ==========================================================================
+   Replace icons
+   ========================================================================== */
+/* --------------------------------------------------------------------------
+   Context menu
+   -------------------------------------------------------------------------- */
 #context-back {
   --menuitem-icon: var(--gnome-icon-go-previous-symbolic) !important;
 }
@@ -76,7 +88,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
     --menuitem-icon: var(--gnome-icon-starred-symbolic) !important;
   }
 }
-/* UI */
+/* --------------------------------------------------------------------------
+   UI
+   -------------------------------------------------------------------------- */
 .private-browsing-indicator-icon {
 /*   list-style-image: url("account-private.svg", unset) !important; */
 }
@@ -314,8 +328,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 #library-button {
   list-style-image: var(--gnome-icon-library-symbolic) !important;
 }
-
-/* Identity icons */
+/* --------------------------------------------------------------------------
+   Identity icons
+   -------------------------------------------------------------------------- */
 #identity-icon {
   list-style-image: var(--gnome-icon-edit-find-symbolic) !important;
 }
@@ -336,7 +351,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 #urlbar-input-container[pageproxystate="valid"] > #tracking-protection-icon-container > #tracking-protection-icon-box > #tracking-protection-icon {
   list-style-image: var(--gnome-icon-shield-full-symbolic) !important;
 }
-/* Security */
+/* --------------------------------------------------------------------------
+   Security
+   -------------------------------------------------------------------------- */
 .identity-popup-security-connection,
 #appMenu-report-broken-site-button {
   list-style-image: var(--gnome-icon-warning-outline-symbolic) !important;
@@ -431,7 +448,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 #sidebar-switcher-tabs {
 /*   list-style-image: url("send-to-device.svg", unset) !important; */
 }
-/* Tab icons */
+/* --------------------------------------------------------------------------
+   Tab icons
+   -------------------------------------------------------------------------- */
 .tab-icon-image[src="chrome://branding/content/icon32.png"],
 .tab-icon-image[src="chrome://browser/skin/privatebrowsing/favicon.svg"]
  {
@@ -449,8 +468,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
  {
 /*   content: url("customize.svg", unset) !important; */
 }
-
-/* Permissions */
+/* --------------------------------------------------------------------------
+   Permissions
+   -------------------------------------------------------------------------- */
 #zen-site-data-icon-button {
   & image {
     list-style-image: var(--gnome-icon-view-more-symbolic) !important;
@@ -584,8 +604,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 .zen-permission-cookie-icon {
 /*   list-style-image: url("cookies-fill.svg", unset); */
 }
-
-/* Tab sound icons */
+/* --------------------------------------------------------------------------
+   Tab sound icons
+   -------------------------------------------------------------------------- */
 .tab-icon-overlay[soundplaying] {
   list-style-image: var(--gnome-icon-speaker-3-symbolic) !important;
 }
@@ -728,6 +749,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 .zen-browser-toolbar-copy-domain {
   list-style-image: var(--gnome-icon-chain-link-loose-symbolic) !important;
 }
+/* --------------------------------------------------------------------------
+   Boost
+   -------------------------------------------------------------------------- */
 #zen-boost-case[case-mode="capitalize"] {
 /*   list-style-image: url("text-title-case.svg", unset); */
 }
@@ -776,7 +800,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 .sr-airplane {
 /*   list-style-image: url("selectable/airplane.svg", unset); */
 }
-/* Others */
+/* --------------------------------------------------------------------------
+   Others
+   -------------------------------------------------------------------------- */
 #import-button {
   list-style-image: var(--gnome-icon-arrow-into-box-symbolic) !important;
 }
@@ -860,6 +886,9 @@ toolbarbutton[data-l10n-id="library-footer-close-button"] image {
 .toolbarbutton-1.close img {
   content: var(--gnome-icon-window-close-symbolic) !important;
 }
+/* --------------------------------------------------------------------------
+   Settings
+   -------------------------------------------------------------------------- */
 .zen-settings-drag-handle {
   content: var(--gnome-icon-draggable-symbolic) !important;
 }
@@ -920,7 +949,9 @@ toolbarbutton[data-l10n-id="library-footer-close-button"] image {
 .zen-settings-category[data-action="open-about"] img {
   content: var(--gnome-icon-info-outline-symbolic) !important;
 }
-/*  */
+/* --------------------------------------------------------------------------
+   Toolbar
+   -------------------------------------------------------------------------- */
 .zen-browser-toolbar-site-info {
   list-style-image: var(--gnome-icon-view-more-symbolic) !important;
 }

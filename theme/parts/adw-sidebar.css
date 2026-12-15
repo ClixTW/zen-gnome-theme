@@ -1,6 +1,8 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --tab-box-shadow-selected: none !important;
   --zen-active-tab-scale: none !important;
@@ -11,7 +13,9 @@
   --zen-sidebar-notification-shadow: none !important;
 }
 
-/* Sidebar */
+/* ==========================================================================
+   Sidebar
+   ========================================================================== */
 #navigator-toolbox {
   --border-radius-medium: var(--gnome-entry-radius) !important;
   --zen-compact-mode-no-padding-radius-fix: -4px !important;
@@ -22,7 +26,9 @@
   }
 }
 
-/* Essentials tabs */
+/* ==========================================================================
+   Essentials tabs
+   ========================================================================== */
 #zen-essentials {
   --tab-background-color-hover: var(--gnome-selected-hover-color) !important;
   .tabbrowser-tab {
@@ -66,7 +72,9 @@
     }
   }
 }
-/* Audio indicator */
+/* --------------------------------------------------------------------------
+   Audio indicator
+   -------------------------------------------------------------------------- */
 #zen-essentials .tab-icon-overlay {
   background-image: none !important;
   background-color: color-mix(in srgb, var(--gnome-menu-color) 10%, var(--gnome-menu-background)) !important;
@@ -82,7 +90,9 @@
   }
 }
 
-/* Tabs */
+/* ==========================================================================
+   Tabs
+   ========================================================================== */
 zen-workspace {
   --toolbox-textcolor: var(--gnome-menu-color) !important;
   --tab-background-color-hover: var(--gnome-hover-color) !important;
@@ -113,7 +123,9 @@ zen-workspace {
   border-radius: 99px !important;
 }
 
-/* Tab group */
+/* ==========================================================================
+   Tab group
+   ========================================================================== */
 tab-group[split-view-group] {
   --zen-split-view-active-tab-bg: transparent !important;
   tab.tabbrowser-tab .tab-background {
@@ -141,7 +153,9 @@ tab-group[split-view-group] {
   }
 }
 
-/* Media card */
+/* ==========================================================================
+   Media card
+   ========================================================================== */
 #zen-media-controls-toolbar {
   .zen-media-pip-button {
     visibility: collapse !important;
@@ -159,12 +173,16 @@ tab-group[split-view-group] {
   }
 }
 
-/* Update info card */
+/* ==========================================================================
+   Update info card
+   ========================================================================== */
 .zen-sidebar-notification-close-button {
   border-radius: 99px !important;
 }
 
-/* Workspace icon */
+/* ==========================================================================
+   Workspace icon
+   ========================================================================== */
 #zen-workspaces-button .zen-workspace-icon[no-icon="true"] {
   toolbarbutton & {
     width: 6px !important;
@@ -188,7 +206,9 @@ tab-group[split-view-group] {
   }
 }
 
-/* Sidebars */
+/* ==========================================================================
+   Sidebars
+   ========================================================================== */
 #sidebar-header {
   --zen-native-inner-radius: 0 !important;
   background-color: var(--gnome-secondary-sidebar-background) !important;

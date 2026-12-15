@@ -1,12 +1,15 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --inactive-window-transition: var(--gnome-animation-time) !important;
 }
-  
-/* Background */
-/* gnome-animation-time */
+
+/* ==========================================================================
+   Background
+   ========================================================================== */
 toolbarbutton:not(.subviewbutton),
 toolbarbutton::before,
 .toolbarbutton-icon,
@@ -37,7 +40,6 @@ button:not(.dialog-button-box button),
 .mod-button {
   transition: background var(--gnome-animation-time) !important;
 }
-/* gnome-tab-animation-time */
 .urlbarView-row,
 .urlbarView-favicon,
 .urlbarView-title-separator::before,
@@ -48,34 +50,40 @@ button:not(.dialog-button-box button),
   transition: background var(--gnome-tab-animation-time) !important;
 }
 
-/* Filter */
-/* gnome-tab-animation-time */
+/* ==========================================================================
+   Filter
+   ========================================================================== */
 #zen-essentials .tabbrowser-tab[visuallyselected] .tab-background::after {
   transition: filter var(--gnome-tab-animation-time) !important;
 }
 
-/* Opacity */
-/* gnome-animation-time */
+/* ==========================================================================
+   Opacity
+   ========================================================================== */
 toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inactive,
 input::-moz-search-clear-button,
 .zen-media-pip-button {
   transition: opacity var(--gnome-animation-time) !important;
 }
 
-/* Fill opacity */
-/* gnome-animation-time */
+/* ==========================================================================
+   Fill opacity
+   ========================================================================== */
 #zen-workspaces-button toolbarbutton .zen-workspace-icon {
   transition: fill-opacity var(--gnome-animation-time) !important;
 }
 
-/* Scale */
-/* gnome-animation-time */
+/* ==========================================================================
+   Scale
+   ========================================================================== */
 #zen-workspaces-button toolbarbutton .zen-workspace-icon[no-icon="true"],
 #controls #scrubber::-moz-range-thumb {
   transition: scale var(--gnome-animation-time) !important;
 }
 
-/* Multiple */
+/* ==========================================================================
+   Multiple
+   ========================================================================== */
 .tab-icon-overlay,
 #zen-copy-url-button,
 .unified-extensions-item,

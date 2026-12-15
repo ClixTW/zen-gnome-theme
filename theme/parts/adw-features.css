@@ -1,6 +1,8 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Emojis picker */
+/* ==========================================================================
+   Emojis picker
+   ========================================================================== */
 #PanelUI-zen-emojis-picker {
   zoom: 1.2 !important;
   toolbarbutton {
@@ -20,7 +22,9 @@
   zoom: 0.9 !important;
 }
 
-/* Site data popup */
+/* ==========================================================================
+   Site data popup
+   ========================================================================== */
 #zen-unified-site-data-panel {
   margin: 0 -16px !important;
 }
@@ -108,14 +112,18 @@
   }
 }
 
-/* Library */
+/* ==========================================================================
+   Library
+   ========================================================================== */
 zen-library {
   --zen-library-pill-bg: var(--gnome-button-background) !important;
   --zen-library-pill-hover-bg: var(--gnome-button-hover-background) !important;
   --zen-library-radius: var(--gnome-button-radius) !important;
   color: var(--gnome-menu-color) !important;
 }
-/* Button */
+/* --------------------------------------------------------------------------
+   Button
+   -------------------------------------------------------------------------- */
 #library-button-badge:not([downloading]) {
   opacity: 0 !important;
   transition: opacity var(--gnome-animation-time) 2s !important;
@@ -137,7 +145,9 @@ zen-library {
 .zen-library-download-list-download {
   border-radius: var(--gnome-card-radius) !important;
 }
-/* Sidebar */
+/* --------------------------------------------------------------------------
+   Sidebar
+   -------------------------------------------------------------------------- */
 #zen-library-side {
   background-image: none !important;
   background-color: var(--gnome-secondary-sidebar-background) !important;
@@ -166,7 +176,9 @@ zen-library {
     background-color: var(--gnome-selected-color) !important;
   }
 }
-/* Search */
+/* --------------------------------------------------------------------------
+   Search
+   -------------------------------------------------------------------------- */
 .zen-library-search-top {
   .zen-library-search-box {
     height: var(--gnome-button-size) !important;
@@ -193,7 +205,9 @@ zen-library {
     }
   }
 }
-/* Row */
+/* --------------------------------------------------------------------------
+   Row
+   -------------------------------------------------------------------------- */
 .zen-library-row {
   border-radius: var(--gnome-card-radius) !important;
   .zen-library-row-actions .toolbarbutton-icon {
@@ -201,7 +215,9 @@ zen-library {
     overflow: visible !important;
   }
 }
-/* Media */
+/* --------------------------------------------------------------------------
+   Media
+   -------------------------------------------------------------------------- */
 .zen-library-media-grid {
   gap: 0 !important;
   .zen-library-media-item {
@@ -254,7 +270,9 @@ zen-library {
     }
   }
 }
-/* Boosts */
+/* --------------------------------------------------------------------------
+   Boosts
+   -------------------------------------------------------------------------- */
 .zen-library-boost-icon::before {
   border: 3px solid var(--gnome-accent-bg) !important;
   background-color: var(--gnome-button-checked-background) !important;
@@ -273,7 +291,9 @@ zen-library {
     }
   }
 }
-/* Spaces */
+/* --------------------------------------------------------------------------
+   Spaces
+   -------------------------------------------------------------------------- */
 .zen-library-space,
 .zen-library-space::before {
   border-radius: var(--gnome-popover-radius) !important;
@@ -327,7 +347,9 @@ zen-library {
   }
 }
 
-/* Boost */
+/* ==========================================================================
+   Boost
+   ========================================================================== */
 #zenBoostWindow {
   --zen-boosts-primary-background: var(--gnome-menu-background) !important;
   --zen-boosts-secondary-background: var(--gnome-menu-background) !important;
@@ -365,7 +387,9 @@ zen-library {
   }
 }
 
-/* Settings */
+/* ==========================================================================
+   Settings
+   ========================================================================== */
 #zen-settings-root {
   .zen-settings-card {
     border-radius: var(--gnome-card-radius) !important;
@@ -436,7 +460,9 @@ zen-library {
     max-width: 600px !important;
   }
 }
-/* Appearance */
+/* --------------------------------------------------------------------------
+   Appearance
+   -------------------------------------------------------------------------- */
 #zen-settings-pane-appearance {
   .zen-settings-layout-row {
     display:  grid !important;
@@ -451,7 +477,9 @@ zen-library {
     }
   }
 }
-/* Shortcuts */
+/* --------------------------------------------------------------------------
+   Shortcuts
+   -------------------------------------------------------------------------- */
 #zen-settings-pane-shortcuts {
   #zen-settings-shortcuts-list {
     --zen-settings-sticky-background: color-mix(in srgb, var(--gnome-menu-background) 80%, var(--gnome-accent-bg)) !important;
@@ -473,7 +501,9 @@ zen-library {
     }
   }
 }
-/* Dialog */
+/* --------------------------------------------------------------------------
+   Dialog
+   -------------------------------------------------------------------------- */
 /* WIP */
 .zen-settings-dialog {
   .zen-settings-button-primary {

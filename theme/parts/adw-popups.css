@@ -1,6 +1,8 @@
 @namespace xul "http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul";
 
-/* Override vars */
+/* ==========================================================================
+   Override vars
+   ========================================================================== */
 :root {
   --panel-border-color: transparent !important;
   --panel-separator-color: var(--gnome-menu-separator-color) !important;
@@ -11,7 +13,9 @@
   --arrowpanel-background: var(--gnome-menu-background) !important;
 }
 
-/* Popup menus and context menus */
+/* ==========================================================================
+   Popup menus and context menus
+   ========================================================================== */
 menupopup,
 panel {
   --menuitem-padding: 4px 12px !important;
@@ -35,7 +39,9 @@ panel-list {
   border-radius: var(--gnome-menu-radius) !important;
 }
 
-/* Separators */
+/* ==========================================================================
+   Separators
+   ========================================================================== */
 menuseparator,
 panel toolbarseparator {
   padding-block: var(--gnome-menu-padding) !important;
@@ -49,7 +55,9 @@ panel toolbarseparator {
   }
 }
 
-/* Menu items */
+/* ==========================================================================
+   Menu items
+   ========================================================================== */
 menuitem:is([type="checkbox"],
 [checked="true"]) .menu-icon,
 menuitem[type="radio"] .menu-icon {
@@ -79,7 +87,9 @@ menuitem[badge]::after {
   }
 }
 
-/* Panel */
+/* ==========================================================================
+   Panel
+   ========================================================================== */
 panelmultiview .panel-header {
   padding-bottom: 0 !important;
   toolbarbutton {
@@ -130,7 +140,9 @@ panelmultiview .panel-header {
   border-radius: var(--gnome-menu-radius) !important;
 }
 
-/* Folder tab popups */
+/* ==========================================================================
+   Folder tab popups
+   ========================================================================== */
 #zen-folder-tabs-popup {
   .tabs-list-header {
     margin-inline: var(--gnome-menu-padding) !important;
@@ -152,7 +164,9 @@ panelmultiview .panel-header {
   }
 }
 
-/* Notification popups */
+/* ==========================================================================
+   Notification popups
+   ========================================================================== */
 popupnotification {
   .popup-notification-body {
     padding: 2px !important;
@@ -166,7 +180,9 @@ popupnotification {
   }
 }
 
-/* Translation panel */
+/* ==========================================================================
+   Translation panel
+   ========================================================================== */
 #full-page-translations-panel-multiview {
   .panel-header {
     font-size: 20px !important;
@@ -192,7 +208,9 @@ popupnotification {
   }
 }
 
-/* Bookmark panel */
+/* ==========================================================================
+   Bookmark panel
+   ========================================================================== */
 #zenEditBookmarkPanelFaviconContainer {
   padding: var(--gnome-menu-item-padding) !important;
   height: fit-content !important;
@@ -220,7 +238,9 @@ popupnotification {
   margin-left: 0 !important;
 }
 
-/* Download panel */
+/* ==========================================================================
+   Download panel
+   ========================================================================== */
 #downloadsListBox richlistitem {
   border-radius: var(--gnome-card-radius) !important;
   &:hover {
@@ -231,13 +251,17 @@ popupnotification {
   }
 }
 
-/* Autocomplete suggestions */
+/* ==========================================================================
+   Autocomplete suggestions
+   ========================================================================== */
 #PopupAutoComplete richlistbox {
   padding-block: 0 !important;
   padding-inline: var(--gnome-menu-padding) !important;
 }
 
-/* Notification messages */
+/* ==========================================================================
+   Notification messages
+   ========================================================================== */
 .notificationbox-stack {
   margin: 12px !important;
   notification-message {
@@ -248,7 +272,9 @@ popupnotification {
   }
 }
 
-/* Toast notifications */
+/* ==========================================================================
+   Toast notifications
+   ========================================================================== */
 #zen-toast-container {
   left: 0 !important;
   right: 0 !important;
@@ -273,7 +299,9 @@ popupnotification {
   }
 }
 
-/* Ctrl-Tab */
+/* ==========================================================================
+   Ctrl-Tab
+   ========================================================================== */
 #ctrlTab-panel {
   --panel-border-radius: var(--gnome-dialog-radius) !important;
   --panel-background-color: var(--gnome-toolbar-background) !important;
@@ -300,9 +328,13 @@ popupnotification {
   }
 }
 
-/* Context menu cleanup */
+/* ==========================================================================
+   Context menu cleanup
+   ========================================================================== */
 @media not (-moz-pref("zen.gnome.theme.context-menu-cleanup.disabled")) {
-  /* Tab and UI items */
+/* --------------------------------------------------------------------------
+   Tab and UI items
+   -------------------------------------------------------------------------- */
   #context_openANewTab,
   #context_reloadTab,
   #context_reloadSelectedTabs,
@@ -317,7 +349,9 @@ popupnotification {
   #context_sendTabToDevice,
   #context_closeDuplicateTabs,
   #context_zenReorderWorkspaces,
-  /* Page and link items */
+/* --------------------------------------------------------------------------
+   Page and link items
+   -------------------------------------------------------------------------- */
   #context-openlink,
   #context-openlinkprivate,
   #context-zenSplitLink,
@@ -333,7 +367,9 @@ popupnotification {
   #context-viewpartialsource-selection,
   #context-viewsource,
   #context-inspect-a11y,
-  /* Separators */
+/* --------------------------------------------------------------------------
+   Separators
+   -------------------------------------------------------------------------- */
   #tabContextMenu:has(#context_zen-add-essential[hidden]):has(#context_zen-remove-essential[hidden]) #context_zen-remove-essential + menuseparator,
   #tabContextMenu #context_zen-edit-tab-icon + menuseparator,
   #contentAreaContextMenu:has(#context-copylink[hidden]) #context-sep-copylink,
@@ -343,6 +379,7 @@ popupnotification {
     color: red !important;
   }
 }
+/* Hide icons */
 #contentAreaContextMenu {
   .webextension-menuitem .menu-icon {
     display: none !important;
