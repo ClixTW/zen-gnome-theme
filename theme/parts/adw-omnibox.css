@@ -114,7 +114,7 @@
   .urlbar-input-box {
     position: absolute !important;
     margin-inline: 0 !important;
-    min-width: 100% !important;
+    width: 100% !important;
   }
   .unified-extensions-item {
     display: none !important;
