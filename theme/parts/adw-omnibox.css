@@ -133,6 +133,11 @@
       background-color: var(--gnome-button-active-background) !important;
     }
 :root[zen-has-empty-tab="true"] #urlbar:not([breakout-extend]) .urlbar-input-container {
+  .urlbar-input-box {
+    position: absolute !important;
+    margin-inline: 0 !important;
+    min-width: 100% !important;
+  }
   .unified-extensions-item {
     display: none !important;
   }
