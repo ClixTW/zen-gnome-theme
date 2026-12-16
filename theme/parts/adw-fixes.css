@@ -25,7 +25,7 @@
 :root:not([zen-single-toolbar="true"]):has([zen-compact-mode="true"]) {
   --zen-toolbar-height-with-bookmarks: calc(var(--zen-toolbar-height) + 40px) !important;
   #TabsToolbar {
-  margin-top: 6px !important;
+    margin-top: 6px !important;
   }
 }
 /* Fix alignment for zoom button label */
