@@ -36,8 +36,11 @@
       &::before {
         display: none !important;
       }
-      &:not([pending])::after {
+      &::after {
         filter: blur(35px) saturate(50%) contrast(0.7) !important;
+      }
+      &[pending]::after {
+        background: var(--gnome-selected-color) !important;
       }
     }
     @media (prefers-color-scheme: dark) {
