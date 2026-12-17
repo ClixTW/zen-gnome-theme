@@ -32,7 +32,7 @@
 #zen-essentials {
   --tab-background-color-hover: var(--gnome-selected-hover-color) !important;
   .tabbrowser-tab {
-    &[visuallyselected] .tab-background {
+    &[visuallyselected]:not([pending]) .tab-background {
       &::before {
         display: none !important;
       }
