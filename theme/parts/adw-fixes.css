@@ -23,7 +23,9 @@
    ========================================================================== */
 /* Add missing top margin to multiple toolbars in compact mode */
 :root:not([zen-single-toolbar="true"]):has([zen-compact-mode="true"]) {
-  --zen-toolbar-height-with-bookmarks: calc(var(--zen-toolbar-height) + 40px) !important;
+  &[zen-has-bookmarks] {
+    --zen-toolbar-height-with-bookmarks: calc(var(--zen-toolbar-height) + 40px) !important;
+  }
   #titlebar {
     padding-top: 6px !important;
   }
