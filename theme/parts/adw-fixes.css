@@ -19,6 +19,36 @@
 }
 
 /* ==========================================================================
+   Sidebar
+   ========================================================================== */
+/* Resolve visual glitch when visuallyselected and pending coexist */
+.tabbrowser-tab[zen-essential="true"] {
+  &[visuallyselected][pending="true"] .tab-background::after {
+    background: var(--gnome-selected-color) !important;
+    filter: none !important;
+  }
+  &[visuallyselected][pending="true"]:hover .tab-background::after {
+    background: var(--gnome-selected-hover-color) !important;
+    filter: none !important;
+  }
+  &[visuallyselected][pending="true"]:active .tab-background::after {
+    background: var(--gnome-selected-active-color) !important;
+    filter: none !important;
+  }
+}
+.tabbrowser-tab:not([zen-essential="true"]) {
+  &[visuallyselected][pending="true"] .tab-background {
+    background: transparent !important;
+  }
+  &[visuallyselected][pending="true"]:hover .tab-background {
+    background: var(--gnome-hover-color) !important;
+  }
+  &[visuallyselected][pending="true"]:active .tab-background {
+    background: var(--gnome-active-color) !important;
+  }
+}
+
+/* ==========================================================================
    Toolbar
    ========================================================================== */
 /* Add missing top margin to multiple toolbars in compact mode */
