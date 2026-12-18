@@ -372,8 +372,8 @@ popupnotification {
   #contentAreaContextMenu:has(#context-copylink[hidden]) #context-sep-copylink,
   #context_sendTabToDeviceSeparator,
   #context-sep-sendlinktodevice {
-    display: none !important;
-    color: red !important;
+/*     display: none !important; */
+/*     color: red !important; */
   }
 }
 /* Hide icons */
