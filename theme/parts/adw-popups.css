@@ -335,12 +335,10 @@ popupnotification {
 /* --------------------------------------------------------------------------
    Tab and UI items
    -------------------------------------------------------------------------- */
-  #context_openANewTab,
   #context_reloadTab,
   #context_reloadSelectedTabs,
   #context_toggleMuteTab,
   #context_toggleMuteSelectedTabs,
-  #context_zen-edit-tab-title,
   #context_zen-edit-tab-icon,
   #context_bookmarkTab,
   #context_bookmarkSelectedTabs,
@@ -354,7 +352,6 @@ popupnotification {
    -------------------------------------------------------------------------- */
   #context-openlink,
   #context-openlinkprivate,
-  #context-zenSplitLink,
   #context-bookmarklink,
   #context-savelink,
   #context-stripOnShareLink,
