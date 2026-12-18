@@ -29,56 +29,51 @@
 /* ==========================================================================
    Essentials tabs
    ========================================================================== */
-#zen-essentials {
+.tabbrowser-tab[zen-essential="true"] {
   --tab-background-color-hover: var(--gnome-selected-hover-color) !important;
-  .tabbrowser-tab {
-    &[visuallyselected] .tab-background {
-      &::before {
-        display: none !important;
-      }
+  &[visuallyselected] .tab-background {
+    &::before {
+      display: none !important;
+    }
+    &::after {
+      mask-image: none !important;
+      filter: blur(35px)  contrast(0.3) !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    &[visuallyselected]:hover .tab-background {
       &::after {
-        filter: blur(35px) saturate(50%) contrast(0.7) !important;
-      }
-      &[pending]::after {
-        background: var(--gnome-selected-color) !important;
+        filter: blur(35px)  contrast(0.3) brightness(1.1) !important;
       }
     }
-    @media (prefers-color-scheme: dark) {
-      &[visuallyselected]:hover .tab-background {
-        &::after {
-          filter: blur(35px) saturate(50%) contrast(0.7) brightness(1.1) !important;
-        }
-      }
-      &[visuallyselected]:active .tab-background {
-        &::after {
-          filter: blur(35px) saturate(50%) contrast(0.7) brightness(1.3) !important;
-        }
+    &[visuallyselected]:active .tab-background {
+      &::after {
+        filter: blur(35px)  contrast(0.3) brightness(1.3) !important;
       }
     }
-    @media (prefers-color-scheme: light) {
-      &[visuallyselected]:hover .tab-background {
-        &::after {
-          filter: blur(35px) saturate(50%) contrast(0.7) brightness(0.9) !important;
-        }
-      }
-      &[visuallyselected]:active .tab-background {
-        &::after {
-          filter: blur(35px) saturate(50%) contrast(0.7) brightness(0.7) !important;
-        }
+  }
+  @media (prefers-color-scheme: light) {
+    &[visuallyselected]:hover .tab-background {
+      &::after {
+        filter: blur(35px)  contrast(0.3) brightness(0.9) !important;
       }
     }
-    &[zen-glance-tab="true"] .tab-background {
-      border: none !important;
-      background-image: image(var(--gnome-selected-active-color)) !important;
-      background-color: var(--gnome-sidebar-background) !important;
-      box-shadow: var(--gnome-menu-shadow) !important;
+    &[visuallyselected]:active .tab-background {
+      &::after {
+        filter: blur(35px)  contrast(0.3) brightness(0.7) !important;
+      }
     }
   }
 }
-/* --------------------------------------------------------------------------
-   Audio indicator
-   -------------------------------------------------------------------------- */
-#zen-essentials .tab-icon-overlay {
+/* Glance tab */
+.tabbrowser-tab[zen-glance-tab="true"] .tab-background {
+  border: none !important;
+  background-image: image(var(--gnome-selected-active-color)) !important;
+  background-color: var(--gnome-sidebar-background) !important;
+  box-shadow: var(--gnome-menu-shadow) !important;
+}
+/* Audio indicator */
+.tabbrowser-tab[zen-essential="true"] .tab-icon-overlay {
   background-image: none !important;
   background-color: color-mix(in srgb, var(--gnome-menu-color) 10%, var(--gnome-menu-background)) !important;
   &:hover {
