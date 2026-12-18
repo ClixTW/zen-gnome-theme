@@ -13,6 +13,7 @@
    URL bar
    ========================================================================== */
 .urlbar-input {
+  &,
   &[aria-expanded="false"] {
     text-align: center !important;
   }
