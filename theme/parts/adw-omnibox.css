@@ -59,6 +59,7 @@
     min-height: 100% !important;
     min-width: var(--gnome-button-size) !important;
     border-radius: 0 !important;
+    opacity: 1 !important;
     &:hover {
       background-color: var(--gnome-hover-color) !important;
     }
