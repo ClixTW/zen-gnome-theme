@@ -26,69 +26,43 @@
    Site data popup
    ========================================================================== */
 #zen-unified-site-data-panel {
-  margin: 0 -16px !important;
-}
-#unified-extensions-view {
-  --zen-sidebar-themed-icon-fill: var(--gnome-accent-bg) !important;
-}
-#zen-site-data-header toolbarbutton {
-  border-radius: var(--gnome-button-radius) !important;
-  overflow: hidden !important;
-  fill: var(--gnome-toolbar-icon-fill) !important;
-  &.active:hover::before {
-    background-color: color-mix(in srgb, var(--gnome-menu-color) 15%, var(--gnome-accent-bg)) !important;
-  }
-  &.active:active::before {
-    background-color: color-mix(in srgb, var(--gnome-menu-color) 30%, var(--gnome-accent-bg)) !important;
+  margin: 0 -18px !important;
+  #zen-site-data-header toolbarbutton,
+  #zen-site-data-addons toolbaritem,
+  #zen-site-data-addons vbox > toolbarbutton,
+  #zen-site-data-footer toolbarbutton {
+    border-radius: var(--gnome-button-radius) !important;
+    background-color: var(--gnome-button-background) !important;
     transform: none !important;
-  }
-}
-#zen-site-data-addons {
-  #overflowed-extensions-list,
-  #unified-extensions-area,
-  .unified-extensions-list,
-  #zen-site-data-new-addon-button-container {
-    & > * {
-      border-radius: var(--gnome-button-radius) !important;
+    &:hover {
+      background-color: var(--gnome-button-hover-background) !important;
+    }
+    &:active {
+      background-color: var(--gnome-button-active-background) !important;
+    }
+    &:disabled {
+      opacity: 0.5 !important;
     }
   }
-}
-#zen-site-data-header toolbarbutton,
-#zen-site-data-footer toolbarbutton,
-#zen-site-data-addons :is(#overflowed-extensions-list,
-#unified-extensions-area,
-.unified-extensions-list,
-#zen-site-data-new-addon-button-container) > * {
-  transform: none !important;
-  background-color: var(--gnome-button-background) !important;
-  &:hover {
-    background-color: var(--gnome-button-hover-background) !important;
+  .permission-popup-boost-item toolbarbutton,
+  .permission-popup-permission-item toolbarbutton {
+    &::before {
+      background-color: var(--gnome-button-background) !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    &:hover::before {
+      background-color: var(--gnome-button-hover-background) !important;
+    }
+    &:active::before {
+      background-color: var(--gnome-button-active-background) !important;
+    }
   }
-  &:active {
-    background-color: var(--gnome-button-active-background) !important;
-  }
-  &:disabled {
-    opacity: 0.5 !important;
-  }
-}
-#zen-site-data-new-addon-button {
-  opacity: 0.5 !important;
-}
-.permission-popup-permission-icon,
-.permission-popup-boost-icon {
-  &::before {
-    background-color: var(--gnome-button-background) !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-  &:hover::before {
-    background-color: var(--gnome-button-hover-background) !important;
-  }
-  :is(.permission-popup-permission-item[state="allow"],
-  .permission-popup-boost-item[state="enabled"]) & {
+  #zen-site-data-header toolbarbutton.active,
+  .permission-popup-boost-item[state="enabled"] toolbarbutton,
+  .permission-popup-permission-item[state="allow"] toolbarbutton {
     &::before {
       background-color: var(--gnome-accent-bg) !important;
-      opacity: 1;
     }
     &:hover::before {
       background-color: color-mix(in srgb, var(--gnome-menu-color) 15%, var(--gnome-accent-bg)) !important;
@@ -97,18 +71,27 @@
       background-color: color-mix(in srgb, var(--gnome-menu-color) 30%, var(--gnome-accent-bg)) !important;
     }
   }
-}
-#zen-site-data-footer  {
-  toolbarbutton {
-    height: var(--gnome-button-size) !important;
-    min-width: var(--gnome-button-size) !important;
-    border-radius: var(--gnome-button-radius) !important;
+  /* Header */
+  #zen-site-data-header toolbarbutton {
+    fill: var(--gnome-toolbar-icon-fill) !important;
+    &::before {
+      border-radius: var(--gnome-button-radius) !important;
+      background-color: transparent !important;
+      transform: none !important;
+    }
   }
-  #zen-site-data-security-info  > * {
-    opacity: 1 !important;
+  /* Extensions */
+  #zen-site-data-new-addon-button {
+    opacity: 0.5 !important;
   }
-  #zen-site-data-actions {
-    border-radius: 99px !important;
+  /* Footer */
+  #zen-site-data-footer {
+    #zen-site-data-security-info > * {
+      opacity: 1 !important;
+    }
+    #zen-site-data-actions {
+      border-radius: 99px !important;
+    }
   }
 }
 
