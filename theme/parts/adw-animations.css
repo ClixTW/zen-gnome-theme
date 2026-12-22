@@ -88,6 +88,7 @@ input::-moz-search-clear-button,
 #zen-copy-url-button,
 .unified-extensions-item,
 #zen-site-data-icon-button,
+#urlbar-zoom-button,
 #page-action-buttons .urlbar-page-action {
   transition: opacity var(--gnome-animation-time), background var(--gnome-animation-time) !important;
 }

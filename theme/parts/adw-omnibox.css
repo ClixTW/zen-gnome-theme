@@ -43,7 +43,6 @@
   align-items: stretch !important;
   padding: 0 !important;
   gap: 0 !important;
-  .urlbar-input-box,
   .unified-extensions-item,
   .toolbarbutton-badge-stack,
   .unified-extensions-item-row-wrapper,
@@ -59,47 +58,42 @@
     min-height: 100% !important;
     min-width: var(--gnome-button-size) !important;
     border-radius: 0 !important;
-    &:hover {
-      background-color: var(--gnome-hover-color) !important;
-    }
-    &:active {
-      background-color: var(--gnome-active-color) !important;
-    }
-    &:active:hover {
-      transform: none !important;
-    }
-  }
-  #urlbar-zoom-button,
-  #zen-little-window-container {
-    background-color: var(--gnome-button-background) !important;
+    background-color: transparent !important;
     &:hover {
       background-color: var(--gnome-button-hover-background) !important;
     }
     &:active {
       background-color: var(--gnome-button-active-background) !important;
     }
+    &:active:hover {
+      transform: none !important;
+    }
+  }
+  .urlbar-input,
+  #urlbar-zoom-button {
+    padding-inline: var(--gnome-menu-padding) !important;
+    color: var(--gnome-menu-color) !important;
+  }
+  #zen-little-window-container {
+    background-color: var(--gnome-button-background) !important;
   }
   #zen-copy-url-button {
     order: -1 !important;
   }
-  .urlbar-input {
-    padding-inline: var(--gnome-menu-item-padding) !important;
-    color: var(--gnome-menu-color) !important;
+  .urlbar-input-box {
+    margin: 0 !important;
+    &:hover {
+      background-color: color-mix(in srgb, var(--gnome-button-hover-background), transparent 40%) !important;
+    }
+    &:active {
+      background-color: color-mix(in srgb, var(--gnome-button-active-background), transparent 40%) !important;
+    }
   }
   #urlbar-zoom-button {
-    padding-inline: 6px !important;
+    order: -1 !important;
     font-weight: 500 !important;
+    opacity: 0.6 !important;
     animation: none !important;
-    :root:not([zen-single-toolbar="true"]) & {
-      order: -1 !important;
-      background-color: transparent !important;
-      &:hover {
-        background-color: var(--gnome-hover-color) !important;
-      }
-      &:active {
-        background-color: var(--gnome-active-color) !important;
-      }
-    }
   }
   #identity-box {
     height: auto !important;
