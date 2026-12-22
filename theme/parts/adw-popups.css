@@ -326,6 +326,20 @@ popupnotification {
       text-shadow: none !important;
     }
   }
+  #ctrlTab-showAll {
+    border-radius: var(--gnome-button-radius) !important;
+    background-color: var(--gnome-button-background) !important;
+    text-shadow: none !important;
+    &:hover {
+      background-color: var(--gnome-button-hover-background) !important;
+    }
+    &:active {
+      background-color: var(--gnome-button-active-background) !important;
+    }
+    &:focus {
+      border-color: var(--gnome-accent-bg) !important;
+    }
+  }
 }
 
 /* ==========================================================================
