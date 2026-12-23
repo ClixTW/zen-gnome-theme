@@ -119,25 +119,22 @@
 /* ==========================================================================
    Floating URL bar
    ========================================================================== */
-.urlbar {
+#urlbar[breakout-extend] {
   --urlbarview-separator-color: var(--gnome-menu-separator-color) !important;
-}
-.urlbar-background {
-  outline: none !important;
-  #urlbar[breakout-extend] & {
-    background-color: var(--gnome-menu-background) !important;
+  .urlbar-background {
+    outline: none !important;
     border-radius: var(--gnome-dialog-radius) !important;
+    background-color: var(--gnome-menu-background) !important;
     box-shadow: var(--gnome-menu-shadow), var(--gnome-menu-shadow) !important;
   }
+  &::before {
+    animation: none !important;
+  }
+  :root[zen-no-padding="true"]:not([zen-single-toolbar="true"],
+  [zen-floating-urlbar="true"]) & {
+    margin-top: 6px !important;
+  }
 }
-#urlbar[breakout-extend]::before {
-  animation: none !important;
-}
-:root:not([zen-single-toolbar="true"],
-[zen-floating-urlbar="true"]) #urlbar[breakout-extend] {
-  margin-top: 6px !important;
-}
-
 /* --------------------------------------------------------------------------
    URL bar results
    -------------------------------------------------------------------------- */
@@ -169,8 +166,8 @@
     [type="top_site"],
     [type="bookmark"]) .urlbarView-favicon,
     .urlbarView-shortcutContent {
-      color: var(--gnome-menu-color) !important;
       background-color: var(--gnome-trough-background) !important;
+      color: var(--gnome-menu-color) !important;
     }
   }
   .urlbarView-favicon {
