@@ -142,6 +142,7 @@
   --link-color: color-mix(in srgb, var(--gnome-menu-color), transparent 40%) !important;
   --zen-urlbar-view-url-color: var(--link-color) !important;
   --urlbarview-text-color-action: var(--link-color) !important;
+  height: 45px !important;
   border-radius: var(--gnome-popover-radius) !important;
   color: var(--gnome-menu-color) !important;
   &:hover {
