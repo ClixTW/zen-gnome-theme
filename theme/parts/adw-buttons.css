@@ -65,13 +65,7 @@ button {
 #chevron-button {
   height: auto !important;
 }
-
-.toolbarbutton-1:not(#tabs-newtab-button),
-  &:hover {
-    background-color: var(--gnome-button-hover-background) !important;
-  }
-    background-color: var(--gnome-button-active-background) !important;
-  }
+.toolbarbutton-1:not(#tabs-newtab-button) {
   --toolbarbutton-padding-inner: 8px !important;
 }
 
