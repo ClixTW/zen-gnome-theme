@@ -67,8 +67,11 @@ button {
 }
 
 .toolbarbutton-1:not(#tabs-newtab-button),
-.urlbar-page-action,
-.identity-box-button {
+  &:hover {
+    background-color: var(--gnome-button-hover-background) !important;
+  }
+    background-color: var(--gnome-button-active-background) !important;
+  }
   --toolbarbutton-padding-inner: 8px !important;
 }
 

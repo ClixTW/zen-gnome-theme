@@ -31,6 +31,8 @@ menulist {
 }
 panel-list {
   --panel-list-background-color: var(--gnome-menu-background) !important;
+  padding: var(--gnome-menu-padding) !important;
+  border: none !important;
 }
 .panel-subview-footer-button {
   padding-block: var(--gnome-menu-padding) !important;

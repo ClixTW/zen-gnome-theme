@@ -198,6 +198,14 @@
     }
   }
   .urlbarView-button-result-menu {
-    display: none !important;
+    margin-inline: 0 8px !important;
+    background-color: var(--gnome-button-background) !important;
+    color: var(--gnome-menu-color) !important;
+    &:hover {
+      background-color: var(--gnome-button-hover-background) !important;
+    }
+    &:active {
+      background-color: var(--gnome-button-active-background) !important;
+    }
   }
 }
