@@ -6,16 +6,8 @@
    Omnibox
    ========================================================================== */
 /* Fix search icon alignment */
-:not([zen-single-toolbar="true"]) {
-  #identity-icon-box {
-    padding-left: 16px !important;
-  }
-}
-[zen-single-toolbar="true"],
-[zen-floating-urlbar="true"] {
-  #identity-icon-box {
-    padding-inline: 8px 0 !important;
-  }
+:root:not([zen-single-toolbar="true"]) #identity-icon-box {
+  padding-left: 12px !important;
 }
 
 /* ==========================================================================
