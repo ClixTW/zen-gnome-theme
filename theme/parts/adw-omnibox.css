@@ -134,6 +134,10 @@
   animation: none !important;
 }
 :root:not([zen-single-toolbar="true"],
+[zen-floating-urlbar="true"]) #urlbar[breakout-extend] {
+  margin-top: 6px !important;
+}
+
 /* --------------------------------------------------------------------------
    URL bar results
    -------------------------------------------------------------------------- */
