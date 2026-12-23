@@ -133,6 +133,7 @@
 #urlbar[breakout-extend]::before {
   animation: none !important;
 }
+:root:not([zen-single-toolbar="true"],
 /* --------------------------------------------------------------------------
    URL bar results
    -------------------------------------------------------------------------- */
