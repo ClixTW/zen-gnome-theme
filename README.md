@@ -55,7 +55,7 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
 - **Interactions:** Hover, active, and other states are consistently shown through changes in brightness. Bounce and zoom animations are replaced with fades to reduce distractions.
 - **Color Scheme:** Elements, the sidebar, and the window background use the GNOME color palette to blend in with the GNOME environment. The accent color follows the GNOME system setting.
 
-   ![preview-color.webp](assets/preview-color.webp)
+   ![preview-color.webm](assets/preview-color.webm)
 
 ## 📦 Installation
 
