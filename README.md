@@ -66,7 +66,7 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
 5. Restart the browser.
 
 > [!TIP]
-> Using git and symbolic links makes updating easier.
+> Using symbolic links and `git pull` makes updating easier.
 
 ## ✏️ Usage
 
