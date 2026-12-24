@@ -17,7 +17,7 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
   </tr>
 </table>
 
-> [!NOTE]
+> [!IMPORTANT]
 > If you encounter an issue while using a third-party theme, please make sure it is not caused by the theme before reporting it upstream, to avoid unnecessarily bothering the developers.
 
 ## ✨ Features
@@ -30,7 +30,7 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
 
    ![preview-urlbar.png](assets/preview-urlbar.png)
 
-- **Sidebar:** Essentials are tinted based on their icon's overall color. The hamburger menu is moved to the right, while the Overflow button, when available, is moved to the left. For workspaces without an assigned icon, the active indicator grows larger with a subtle scaling animation.
+- **Sidebar:** Essentials are tinted based on their icon's overall color. The hamburger menu is moved to the right, and the Overflow button, if present, moves to the left. Workspaces without an icon are shown in the style of the GNOME Shell workspace switcher.
 
    ![preview-sidebar1.png](assets/preview-sidebar1.png)
    ![preview-sidebar2.png](assets/preview-sidebar2.png)
@@ -40,20 +40,20 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
    ![preview-menu1.png](assets/preview-menu1.png)
    ![preview-menu2.png](assets/preview-menu2.png)
 
-- **Library:** Preserves Zen's built-in workspace background colors, making it easier to distinguish between workspaces when organizing them.
+- **Library:** Workspace backgrounds use Zen's built-in theme colors, so you can easily tell workspaces apart while organizing items.
 
    ![preview-library.png](assets/preview-library.png)
 
-- **Dialog:** Adds polished, native-style windows and buttons.
+- **Dialog:** Mimics the style and buttons of native GNOME dialogs.
 
    ![preview-dialog.png](assets/preview-dialog.png)
 
-- **Icons:** Replaces the default icons with the Adwaita icon set and enhances the dimming effect when a window loses focus, making it easier to tell whether a window is active.
+- **Icons:** Replaces the default icons with the Adwaita icon set. Icons are dimmed when the window is not focused, making its state easier to see.
 
    ![preview-icons.png](assets/preview-icons.png)
 
-- **Interactions:** Hover, active, and other states are consistently indicated through changes in brightness. Many interactions also have subtle animations that stay out of the way.
-- **Color Scheme:** The sidebar and window backgrounds use GNOME-inspired colors, with higher-contrast text and icon colors. The accent color follows the GNOME system setting.
+- **Interactions:** Hover, active, and other states are consistently shown through changes in brightness. Bounce and zoom animations are replaced with fades to reduce distractions.
+- **Color Scheme:** Elements, the sidebar, and the window background use the GNOME color palette to blend in with the GNOME environment. The accent color follows the GNOME system setting.
 
    ![preview-color.webp](assets/preview-color.webp)
 
@@ -65,11 +65,14 @@ A simple theme that brings the clean and elegant look of GNOME's Adwaita to Zen 
 4. Place the `userChrome.css` file and the `theme` folder inside the `chrome` directory.
 5. Restart the browser.
 
+> [!TIP]
+> Using git and symbolic links makes updating easier.
+
 ## ✏️ Usage
 
 1. Set `zen.theme.content-element-separation` to `0` on the `about:config` page. Some styles depend on this setting, so skipping this step may cause visual glitches.
-2. Set `svg.context-properties.content.enabled` to `true` on the `about:config` page. This allows icons to be colored correctly according to the light or dark mode.
-3. Set Zen's built-in dark/light workspace modes to match your GNOME system setting. If your GNOME Shell is using dark mode, all Zen workspaces should also be set to dark mode, and vice versa. Otherwise, you may encounter dark backgrounds with dark icons, making them difficult to distinguish.
+2. Set `svg.context-properties.content.enabled` to `true` on the `about:config` page. This allows icons to be colored correctly.
+3. If icons are hard to see because their color is too close to the light or dark interface, check Zen's built-in workspace theme and make sure its light/dark setting matches your desktop environment.
 
 ## ⚙️ Additional Options
 
@@ -93,9 +96,11 @@ To change an option, simply open the `about:config` page, search for the corresp
 	zen.gnome.theme.hide-menu-icons.disabled
 	```
 
+These options may be removed in the future to keep the theme maintainable.
+
 ## 😞 Known Limitations
 
-- Light mode may have more visual issues. I don't use light mode myself, and debugging it is uncomfortable for my eyes (yes, even with my monitor brightness turned all the way down), so it has received less testing. If you encounter any issues, please open an issue. PRs are also welcome!
+- I try to test the theme in various scenarios, but my own usage is fairly consistent. If a Zen update breaks something, I may not notice it for a while, especially in light mode or layouts other than the single sidebar. If you find a problem, feel free to open an issue. PRs are also welcome!
 
 ## ❓ Not Working?
 
