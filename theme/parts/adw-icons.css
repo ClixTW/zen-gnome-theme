@@ -604,6 +604,9 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 .zen-permission-cookie-icon {
 /*   list-style-image: url("cookies-fill.svg", unset); */
 }
+.zen-permission-developer-icon {
+  list-style-image: var(--gnome-icon-code-symbolic) !important;
+}
 /* --------------------------------------------------------------------------
    Tab sound icons
    -------------------------------------------------------------------------- */
