@@ -118,13 +118,12 @@ panelmultiview .panel-header {
     min-height: 0 !important;
   }
 }
-@media not (-moz-pref("zen.gnome.theme.hide-menu-icons.disabled")) {
-  #appMenu-popup panelview {
-    width: max-content !important;
-  }
-  #appMenu-popup,
-  #customizationui-widget-panel {
-    toolbarbutton:not(.subviewbutton-iconic,
+#appMenu-popup panelview {
+  width: max-content !important;
+}
+#appMenu-popup,
+#customizationui-widget-panel {
+  toolbarbutton:not(.subviewbutton-iconic,
     .remote-tabs-close-button) {
       .toolbarbutton-icon {
         display: none !important;
@@ -132,11 +131,10 @@ panelmultiview .panel-header {
       .toolbarbutton-text {
         padding-left: 0 !important;
       }
-    }
   }
-  #appMenu-zoom-controls label:nth-child(1) {
-    padding-left: 0 !important;
-  }
+}
+#appMenu-zoom-controls label:nth-child(1) {
+  padding-left: 0 !important;
 }
 #PanelUI-fxa-menu-manage-account-button {
   border-radius: var(--gnome-menu-radius) !important;

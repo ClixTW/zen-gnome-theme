@@ -90,11 +90,6 @@ To change an option, simply open the `about:config` page, search for the corresp
     ```
     zen.gnome.theme.context-menu-cleanup.disabled
     ```
-- **Disable menu icon removal:** Useful if you prefer having icons in menus and don't find them visually cluttered.
-
-    ```
-	zen.gnome.theme.hide-menu-icons.disabled
-	```
 
 These options may be removed in the future to keep the theme maintainable.
 
