@@ -38,81 +38,83 @@
 /* --------------------------------------------------------------------------
    Buttons
    -------------------------------------------------------------------------- */
-:root:not([zen-has-empty-tab="true"]) #urlbar:not([breakout-extend]) .urlbar-input-container {
-  --urlbar-icon-border-radius: 0 !important;
-  align-items: stretch !important;
-  padding: 0 !important;
-  gap: 0 !important;
-  .unified-extensions-item,
-  .toolbarbutton-badge-stack,
-  .unified-extensions-item-row-wrapper,
-  .identity-box-button,
-  .urlbar-page-action,
-  .notification-anchor-icon,
-  #urlbar-zoom-button,
-  #zen-little-window-container {
-    justify-content: center !important;
-    align-content: center !important;
-    margin: 0 !important;
-    height: auto !important;
-    min-height: 100% !important;
-    min-width: var(--gnome-button-size) !important;
-    border-radius: 0 !important;
-    background-color: transparent !important;
-    &:hover {
-      background-color: var(--gnome-button-hover-background) !important;
+.urlbar-input-container {
+  :root:not([zen-has-empty-tab="true"]) #urlbar:not([breakout-extend]) & {
+    --urlbar-icon-border-radius: 0 !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    .unified-extensions-item,
+    .toolbarbutton-badge-stack,
+    .unified-extensions-item-row-wrapper,
+    .identity-box-button,
+    .urlbar-page-action,
+    .notification-anchor-icon,
+    #urlbar-zoom-button,
+    #zen-little-window-container {
+      justify-content: center !important;
+      align-content: center !important;
+      margin: 0 !important;
+      height: auto !important;
+      min-height: 100% !important;
+      min-width: var(--gnome-button-size) !important;
+      border-radius: 0 !important;
+      background-color: transparent !important;
+      &:hover {
+        background-color: var(--gnome-button-hover-background) !important;
+      }
+      &:active {
+        background-color: var(--gnome-button-active-background) !important;
+      }
+      &:active:hover {
+        transform: none !important;
+      }
     }
-    &:active {
-      background-color: var(--gnome-button-active-background) !important;
+    .urlbar-input,
+    #urlbar-zoom-button {
+      padding-inline: var(--gnome-menu-padding) !important;
+      color: var(--gnome-menu-color) !important;
     }
-    &:active:hover {
-      transform: none !important;
+    #zen-little-window-container {
+      background-color: var(--gnome-button-background) !important;
+    }
+    #zen-copy-url-button {
+      order: -1 !important;
+    }
+    .urlbar-input-box {
+      margin: 0 !important;
+      &:hover {
+        background-color: color-mix(in srgb, var(--gnome-button-hover-background), transparent 40%) !important;
+      }
+      &:active {
+        background-color: color-mix(in srgb, var(--gnome-button-active-background), transparent 40%) !important;
+      }
+    }
+    #urlbar-zoom-button {
+      order: -1 !important;
+      font-weight: 500 !important;
+      opacity: 0.6 !important;
+      animation: none !important;
+    }
+    #identity-box {
+      height: auto !important;
+    }
+    #translations-button-locale {
+      display: none !important;
+    }
+    .notification-anchor-icon {
+      padding: 9px !important;
     }
   }
-  .urlbar-input,
-  #urlbar-zoom-button {
-    padding-inline: var(--gnome-menu-padding) !important;
-    color: var(--gnome-menu-color) !important;
-  }
-  #zen-little-window-container {
-    background-color: var(--gnome-button-background) !important;
-  }
-  #zen-copy-url-button {
-    order: -1 !important;
-  }
-  .urlbar-input-box {
-    margin: 0 !important;
-    &:hover {
-      background-color: color-mix(in srgb, var(--gnome-button-hover-background), transparent 40%) !important;
+  :root[zen-has-empty-tab="true"] #urlbar:not([breakout-extend]) & {
+    .urlbar-input-box {
+      position: absolute !important;
+      margin-inline: 0 !important;
+      width: 100% !important;
     }
-    &:active {
-      background-color: color-mix(in srgb, var(--gnome-button-active-background), transparent 40%) !important;
+    .unified-extensions-item {
+      display: none !important;
     }
-  }
-  #urlbar-zoom-button {
-    order: -1 !important;
-    font-weight: 500 !important;
-    opacity: 0.6 !important;
-    animation: none !important;
-  }
-  #identity-box {
-    height: auto !important;
-  }
-  #translations-button-locale {
-    display: none !important;
-  }
-  .notification-anchor-icon {
-    padding: 9px !important;
-  }
-}
-:root[zen-has-empty-tab="true"] #urlbar:not([breakout-extend]) .urlbar-input-container {
-  .urlbar-input-box {
-    position: absolute !important;
-    margin-inline: 0 !important;
-    width: 100% !important;
-  }
-  .unified-extensions-item {
-    display: none !important;
   }
 }
 
@@ -171,7 +173,8 @@
     .urlbarView-title-separator::before,
     .urlbarView-url,
     .urlbarView-url strong,
-    &:is([type="search"],[type="url"]) .urlbarView-action {
+    &:is([type="search"],
+    [type="url"]) .urlbarView-action {
       color: var(--gnome-accent) !important;
     }
   }

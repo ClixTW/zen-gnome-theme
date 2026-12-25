@@ -124,13 +124,13 @@ panelmultiview .panel-header {
 #appMenu-popup,
 #customizationui-widget-panel {
   toolbarbutton:not(.subviewbutton-iconic,
-    .remote-tabs-close-button) {
-      .toolbarbutton-icon {
-        display: none !important;
-      }
-      .toolbarbutton-text {
-        padding-left: 0 !important;
-      }
+  .remote-tabs-close-button) {
+    .toolbarbutton-icon {
+      display: none !important;
+    }
+    .toolbarbutton-text {
+      padding-left: 0 !important;
+    }
   }
 }
 #appMenu-zoom-controls label:nth-child(1) {
