@@ -324,6 +324,8 @@ popupnotification {
     }
     .ctrlTab-label {
       text-shadow: none !important;
+      text-overflow: clip !important;
+      mask-image: linear-gradient(to right, black calc(100% - 34px), transparent) !important;
     }
   }
   #ctrlTab-showAll {
