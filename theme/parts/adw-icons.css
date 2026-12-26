@@ -21,10 +21,13 @@ toolbarbutton:not(.zen-glance-sidebar-container toolbarbutton):-moz-window-inact
 /* ==========================================================================
    Fix icon colors
    ========================================================================== */
-.unified-extensions-item,
 .identity-box-button,
 .urlbar-page-action {
-  #navigator-toolbox[zen-has-implicit-hover="true"] &, &:is([open], [showing]), #urlbar[has-popup-open="true"] &, :root[zen-has-empty-tab="true"] &, :root:not([zen-single-toolbar="true"]) & {
+  #navigator-toolbox[zen-has-implicit-hover="true"] &,
+  &:is([open], [showing]),
+  #urlbar[has-popup-open="true"] &,
+  :root[zen-has-empty-tab="true"] &,
+  :root:not([zen-single-toolbar="true"]) & {
     opacity: 0.6 !important;
   }
 }
