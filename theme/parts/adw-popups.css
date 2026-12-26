@@ -144,6 +144,7 @@ panelmultiview .panel-header {
    Folder tab popups
    ========================================================================== */
 #zen-folder-tabs-popup {
+  --zen-folder-tabs-list-max-height: 526px !important;
   .zen-folder-tabs-list-scrollbox {
     margin-block: var(--gnome-menu-padding) !important;
   }
