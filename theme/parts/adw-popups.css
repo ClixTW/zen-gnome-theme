@@ -144,23 +144,8 @@ panelmultiview .panel-header {
    Folder tab popups
    ========================================================================== */
 #zen-folder-tabs-popup {
-  .tabs-list-header {
-    margin-inline: var(--gnome-menu-padding) !important;
-    .zen-folder-tabs-list-search-icon {
-      margin-left: 6px !important;
-    }
-    #zen-folder-tabs-list-search {
-      margin-right: -10px !important;
-    }
-  }
   .zen-folder-tabs-list-scrollbox {
     margin-block: var(--gnome-menu-padding) !important;
-  }
-  .folders-tabs-list-item {
-    margin-inline: 2px !important;
-  }
-  .folders-tabs-list-item-content {
-    border-radius: var(--gnome-card-radius) !important;
   }
 }
 
